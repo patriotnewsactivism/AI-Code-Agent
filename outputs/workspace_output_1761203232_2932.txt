@@ -1,0 +1,6 @@
+150:  const [darkMode, setDarkMode] = useState(true);
+151-  const [showSettings, setShowSettings] = useState(false);
+152-  const [autoPreview, setAutoPreview] = useState(false);
+153-  const [copied, setCopied] = useState(false);
+154-  const [fileTree, setFileTree] = useState({});
+155-

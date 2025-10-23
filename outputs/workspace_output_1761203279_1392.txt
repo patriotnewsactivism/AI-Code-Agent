@@ -1,0 +1,11 @@
+485-      activeFilePath: activeFilePath
+486-    };
+487-    const dataStr = JSON.stringify(project, null, 2);
+488-    const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+489-    
+490:    const exportFileDefaultName = 'project.json';
+491-    const linkElement = document.createElement('a');
+492-    linkElement.setAttribute('href', dataUri);
+493-    linkElement.setAttribute('download', exportFileDefaultName);
+494-    linkElement.click();
+495-  };

@@ -76,7 +76,8 @@
 
 ## Next Immediate Tasks
 - [x] Add syntax highlighting to code editor
-- [ ] Implement automatic GitHub Actions deployment
+- [x] Implement automatic GitHub Actions deployment
+- [x] Add keyboard shortcuts support
 - [ ] Add keyboard shortcuts support
 - [ ] Create comprehensive testing suite
 - [ ] Optimize performance and loading times

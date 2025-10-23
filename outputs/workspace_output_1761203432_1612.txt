@@ -1,0 +1,10 @@
+837-      <div className="flex-shrink-0 p-3 bg-gray-950 border-b border-gray-700 flex justify-between items-center">
+838-        <h2 className="text-sm font-semibold text-gray-300">Live Preview</h2>
+--
+856-    </div>
+857-  );
+858-
+859:  const GitHubModal = ({ title, children, onCancel, onConfirm, confirmText }) => (
+860-    <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
+861-      <div className="bg-gray-800 rounded-lg shadow-xl w-full max-w-md">
+862-        <div className="p-4 border-b border-gray-700">

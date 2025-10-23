@@ -1,0 +1,5 @@
+287:  const handleGenerateCode = useCallback(async () => {
+297:    const apiKey = ""; // API key is handled by the environment
+401:  const handleRunCode = () => {
+417:  const handleFileChange = (newContent) => {
+423:  const handleSelectFile = (path) => {

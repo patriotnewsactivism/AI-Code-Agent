@@ -7,6 +7,7 @@ import {
   Zap, Eye, EyeOff, Copy, Check, Folder, File, History, Share2, ExternalLink
 } from 'lucide-react';
 import SyntaxHighlighter from './SyntaxHighlighter.jsx';
+import useKeyboardShortcuts, { SHORTCUTS } from './useKeyboardShortcuts.jsx';
 
 // --- Default File Structure ---
 const defaultFiles = [
@@ -151,6 +152,61 @@ export default function App() {
   const [autoPreview, setAutoPreview] = useState(false);
   const [copied, setCopied] = useState(false);
   const [fileTree, setFileTree] = useState({});
+
+  // Keyboard Shortcuts
+  const shortcuts = [
+    {
+      combination: SHORTCUTS.RUN,
+      action: () => {
+        const promptInput = document.querySelector('textarea[placeholder*="AI Agent"]');
+        if (promptInput && promptInput.value) {
+          handleGenerateCode();
+        }
+      },
+    },
+    {
+      combination: SHORTCUTS.SAVE,
+      action: () => {
+        if (activeFile) {
+          copyToClipboard(activeFile.content);
+        }
+      },
+    },
+    {
+      combination: SHORTCUTS.TOGGLE_PREVIEW,
+      action: () => handleRunCode(),
+    },
+    {
+      combination: SHORTCUTS.TOGGLE_DARK_MODE,
+      action: () => setDarkMode(!darkMode),
+    },
+    {
+      combination: SHORTCUTS.FOCUS_EDITOR,
+      action: () => setMobileView('editor'),
+    },
+    {
+      combination: SHORTCUTS.FOCUS_FILES,
+      action: () => setMobileView('files'),
+    },
+    {
+      combination: SHORTCUTS.FOCUS_AGENT,
+      action: () => setMobileView('agent'),
+    },
+    {
+      combination: SHORTCUTS.FOCUS_PREVIEW,
+      action: () => setMobileView('preview'),
+    },
+    {
+      combination: SHORTCUTS.TOGGLE_SETTINGS,
+      action: () => setShowSettings(!showSettings),
+    },
+    {
+      combination: SHORTCUTS.REFRESH_PREVIEW,
+      action: () => handleRunCode(),
+    },
+  ];
+
+  useKeyboardShortcuts(shortcuts);
 
   // Build file tree when files change
   useEffect(() => {
