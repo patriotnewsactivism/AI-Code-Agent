@@ -1,0 +1,5 @@
+import { 
+  FileCode, Play, Sparkles, Loader2, TriangleAlert, Bot, User, CornerDownLeft, 
+  Terminal, Github, FilePlus, Trash2, FolderGit2, UploadCloud, DownloadCloud,
+  ChevronDown, ChevronRight, Menu, X, LayoutPanelLeft, BrainCircuit, Code, MonitorPlay,
+  Search, Save, FileUp, FileDown, FolderPlus, RefreshCw, Settings, Moon, Sun,

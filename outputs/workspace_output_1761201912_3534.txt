@@ -1,0 +1,68 @@
+  const EditorPanel = ({ className = "" }) => (
+    <div className={`flex flex-col min-h-0 ${className}`}>
+      <div className="flex-shrink-0 flex justify-between items-center p-2 bg-gray-950 border-b border-gray-700">
+        <div className="flex items-center">
+          <FileCode className="w-4 h-4 mr-2 text-gray-400" />
+          <span className="text-sm text-gray-300">{activeFile?.path || "No file selected"}</span>
+        </div>
+        <div className="flex space-x-2">
+          <button
+            onClick={() => copyToClipboard(activeFile?.content || "")}
+            className="p-1.5 text-gray-400 hover:text-white"
+            title="Copy Content"
+          >
+            {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
+          </button>
+          <button
+            onClick={handleRunCode}
+            disabled={isLoading}
+            className="flex items-center px-3 py-1.5 bg-green-600 rounded-md text-white text-sm font-medium hover:bg-green-700 disabled:bg-gray-600 transition-colors"
+          >
+            <Play className="w-4 h-4 mr-1.5" />
+            Run
+          </button>
+        </div>
+      </div>
+      <textarea
+        value={activeFile?.content || ""}
+        onChange={(e) => handleFileChange(e.target.value)}
+        className="flex-1 w-full h-full p-4 bg-gray-800 text-gray-200 font-mono text-sm resize-none focus:outline-none"
+        spellCheck="false"
+        disabled={!activeFile}
+      />
+    </div>
+  );
+
+  const PreviewPanel = ({ className = "" }) => (
+    <div className={`flex flex-col border-l border-gray-700 ${className}`}>
+      <div className="flex-shrink-0 p-3 bg-gray-950 border-b border-gray-700 flex justify-between items-center">
+        <h2 className="text-sm font-semibold text-gray-300">Live Preview</h2>
+        <button
+          onClick={handleRunCode}
+          disabled={isLoading}
+          className="flex items-center px-3 py-1.5 bg-green-600 rounded-md text-white text-sm font-medium hover:bg-green-700 disabled:bg-gray-600 transition-colors"
+          title="Refresh Preview"
+        >
+          <RefreshCw className={`w-4 h-4 ${isLoading ? 'animate-spin' : ''}`} />
+        </button>
+      </div>
+      <div className="flex-1 bg-white min-h-0">
+        <iframe
+          srcDoc={previewContent}
+          title="Preview"
+          className="w-full h-full border-0"
+          sandbox="allow-scripts allow-modals allow-forms"
+        />
+      </div>
+    </div>
+  );
+
+  const GitHubModal = ({ title, children, onCancel, onConfirm, confirmText }) => (
+    <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
+      <div className="bg-gray-800 rounded-lg shadow-xl w-full max-w-md">
+        <div className="p-4 border-b border-gray-700">
+          <h3 className="text-lg font-semibold">{title}</h3>
+        </div>
+        <div className="p-4">
+          {children}
+        </div>

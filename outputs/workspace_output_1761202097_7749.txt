@@ -1,0 +1,20 @@
+import { 
+  FileCode, Play, Sparkles, Loader2, TriangleAlert, Bot, User, CornerDownLeft, 
+  Terminal, Github, FilePlus, Trash2, FolderGit2, UploadCloud, DownloadCloud,
+  ChevronDown, ChevronRight, Menu, X, LayoutPanelLeft, BrainCircuit, Code, MonitorPlay,
+  Search, Save, FileUp, FileDown, FolderPlus, RefreshCw, Settings, Moon, Sun,
+  Zap, Eye, EyeOff, Copy, Check, Folder, File, History, Share2, ExternalLink
+} from 'lucide-react';
+
+// --- Default File Structure ---
+const defaultFiles = [
+  {
+    path: 'index.html',
+    content: `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>AI Agent Project</title>

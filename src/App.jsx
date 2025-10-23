@@ -1,3 +1,4 @@
+import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { 
   FileCode, Play, Sparkles, Loader2, TriangleAlert, Bot, User, CornerDownLeft, 
   Terminal, Github, FilePlus, Trash2, FolderGit2, UploadCloud, DownloadCloud,
@@ -5,6 +6,7 @@ import {
   Search, Save, FileUp, FileDown, FolderPlus, RefreshCw, Settings, Moon, Sun,
   Zap, Eye, EyeOff, Copy, Check, Folder, File, History, Share2, ExternalLink
 } from 'lucide-react';
+import SyntaxHighlighter from './SyntaxHighlighter.jsx';
 
 // --- Default File Structure ---
 const defaultFiles = [
@@ -755,11 +757,11 @@ export default function App() {
           </button>
         </div>
       </div>
-      <textarea
+      <SyntaxHighlighter
         value={activeFile?.content || ""}
-        onChange={(e) => handleFileChange(e.target.value)}
-        className="flex-1 w-full h-full p-4 bg-gray-800 text-gray-200 font-mono text-sm resize-none focus:outline-none"
-        spellCheck="false"
+        onChange={handleFileChange}
+        filePath={activeFile?.path}
+        className="flex-1 w-full h-full"
         disabled={!activeFile}
       />
     </div>

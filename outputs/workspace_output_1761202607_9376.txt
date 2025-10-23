@@ -1,0 +1,23 @@
+728:        <pre className="flex-1 w-full h-full p-4 bg-gray-800 text-gray-200 font-mono text-xs resize-none focus:outline-none overflow-y-auto whitespace-pre-wrap">
+729-          {agentLog}
+730-        </pre>
+731-      </div>
+732-    </div>
+733-  );
+734-
+735-  const EditorPanel = ({ className = "" }) => (
+736-    <div className={`flex flex-col min-h-0 ${className}`}>
+737-      <div className="flex-shrink-0 flex justify-between items-center p-2 bg-gray-950 border-b border-gray-700">
+738-        <div className="flex items-center">
+--
+763:        className="flex-1 w-full h-full p-4 bg-gray-800 text-gray-200 font-mono text-sm resize-none focus:outline-none"
+764-        spellCheck="false"
+765-        disabled={!activeFile}
+766-      />
+767-    </div>
+768-  );
+769-
+770-  const PreviewPanel = ({ className = "" }) => (
+771-    <div className={`flex flex-col border-l border-gray-700 ${className}`}>
+772-      <div className="flex-shrink-0 p-3 bg-gray-950 border-b border-gray-700 flex justify-between items-center">
+773-        <h2 className="text-sm font-semibold text-gray-300">Live Preview</h2>

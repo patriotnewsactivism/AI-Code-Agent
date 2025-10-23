@@ -1,0 +1,13 @@
+        </div>
+      </div>
+      <textarea
+        value={activeFile?.content || ""}
+        onChange={(e) => handleFileChange(e.target.value)}
+        className="flex-1 w-full h-full p-4 bg-gray-800 text-gray-200 font-mono text-sm resize-none focus:outline-none"
+        spellCheck="false"
+        disabled={!activeFile}
+      />
+    </div>
+  );
+
+  const PreviewPanel = ({ className = "" }) => (

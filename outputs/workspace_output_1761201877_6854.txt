@@ -1,0 +1,5 @@
+total 44
+drwxr-xr-x 2 root root    49 Oct 23 05:25 .
+drwxr-xr-x 9 root root  4096 Oct 23 05:51 ..
+-rw-r--r-- 1 root root 36520 Oct 23 05:24 App.jsx
+-rw-r--r-- 1 root root   235 Oct 23 05:25 main.jsx

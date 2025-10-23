@@ -1,0 +1,7 @@
+143:  const [mobileView, setMobileView] = useState('editor'); // 'files', 'agent', 'editor', 'preview'
+333:  // --- Function to run the code in the editor ---
+358:    setMobileView('editor'); // Switch to editor on mobile
+367:      setMobileView('editor');
+394:    setMobileView('editor');
+868:          <div className={mobileView === 'editor' ? 'block h-full' : 'hidden'}><EditorPanel className="h-full" /></div>
+882:          <button onClick={() => setMobileView('editor')} className={`flex flex-col items-center p-3 ${mobileView === 'editor' ? 'text-blue-400' : 'text-gray-400'}`}>

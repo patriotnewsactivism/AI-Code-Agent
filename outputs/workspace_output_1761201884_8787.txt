@@ -1,0 +1,50 @@
+import { 
+  FileCode, Play, Sparkles, Loader2, TriangleAlert, Bot, User, CornerDownLeft, 
+  Terminal, Github, FilePlus, Trash2, FolderGit2, UploadCloud, DownloadCloud,
+  ChevronDown, ChevronRight, Menu, X, LayoutPanelLeft, BrainCircuit, Code, MonitorPlay,
+  Search, Save, FileUp, FileDown, FolderPlus, RefreshCw, Settings, Moon, Sun,
+  Zap, Eye, EyeOff, Copy, Check, Folder, File, History, Share2, ExternalLink
+} from 'lucide-react';
+
+// --- Default File Structure ---
+const defaultFiles = [
+  {
+    path: 'index.html',
+    content: `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>AI Agent Project</title>
+</head>
+<body class="bg-gray-100 font-sans">
+  <div class="container mx-auto p-4">
+    <h1 class="text-3xl font-bold text-gray-800">Hello, World!</h1>
+    <p class="text-gray-600 mt-2">
+      This is your project. Ask the AI agent to build something!
+    </p>
+    <button id="myButton" class="mt-4 px-4 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition">
+      Click Me
+    </button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>`
+  },
+  {
+    path: 'script.js',
+    content: `document.getElementById('myButton').addEventListener('click', () => {
+  alert('Hello from script.js!');
+});`
+  },
+  {
+    path: 'style.css',
+    content: `/* You can add custom CSS here */
+h1 {
+  color: #2c5282; /* A darker blue */
+}`
+  }
+];
+
