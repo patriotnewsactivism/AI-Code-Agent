@@ -1,0 +1,61 @@
+[main 9af1d33] Add syntax highlighting to code editor
+ 79 files changed, 4524 insertions(+), 1203 deletions(-)
+ create mode 100644 ai-code-agent-netlify-deploy.zip
+ create mode 100644 ai-code-agent-syntax-highlighting.zip
+ mode change 100644 => 100755 node_modules/@babel/parser/bin/babel-parser.js
+ mode change 100644 => 100755 node_modules/baseline-browser-mapping/dist/cli.js
+ mode change 100644 => 100755 node_modules/browserslist/cli.js
+ mode change 100644 => 100755 node_modules/esbuild/bin/esbuild
+ mode change 100644 => 100755 node_modules/jsesc/bin/jsesc
+ mode change 100644 => 100755 node_modules/json5/lib/cli.js
+ mode change 100644 => 100755 node_modules/loose-envify/cli.js
+ mode change 100644 => 100755 node_modules/nanoid/bin/nanoid.cjs
+ mode change 100644 => 100755 node_modules/rollup/dist/bin/rollup
+ mode change 100644 => 100755 node_modules/semver/bin/semver.js
+ mode change 100644 => 100755 node_modules/update-browserslist-db/cli.js
+ mode change 100644 => 100755 node_modules/vite/bin/vite.js
+ create mode 100644 outputs/workspace_output_1761198534_440.txt
+ create mode 100644 outputs/workspace_output_1761198538_3305.txt
+ create mode 100644 outputs/workspace_output_1761198542_7086.txt
+ create mode 100644 outputs/workspace_output_1761198545_3068.txt
+ create mode 100644 outputs/workspace_output_1761198548_4208.txt
+ create mode 100644 outputs/workspace_output_1761198553_9603.txt
+ create mode 100644 outputs/workspace_output_1761198557_1994.txt
+ create mode 100644 outputs/workspace_output_1761198561_5442.txt
+ create mode 100644 outputs/workspace_output_1761198567_5062.txt
+ create mode 100644 outputs/workspace_output_1761198570_2550.txt
+ create mode 100644 outputs/workspace_output_1761198593_4370.txt
+ create mode 100644 outputs/workspace_output_1761198657_1586.txt
+ create mode 100644 outputs/workspace_output_1761198671_4619.txt
+ create mode 100644 outputs/workspace_output_1761198705_1272.txt
+ create mode 100644 outputs/workspace_output_1761198708_1396.txt
+ create mode 100644 outputs/workspace_output_1761198710_8049.txt
+ create mode 100644 outputs/workspace_output_1761198715_4952.txt
+ create mode 100644 outputs/workspace_output_1761198718_1982.txt
+ create mode 100644 outputs/workspace_output_1761201813_4516.txt
+ create mode 100644 outputs/workspace_output_1761201877_6854.txt
+ create mode 100644 outputs/workspace_output_1761201884_8787.txt
+ create mode 100644 outputs/workspace_output_1761201891_4544.txt
+ create mode 100644 outputs/workspace_output_1761201899_3587.txt
+ create mode 100644 outputs/workspace_output_1761201906_9462.txt
+ create mode 100644 outputs/workspace_output_1761201912_3534.txt
+ create mode 100644 outputs/workspace_output_1761202075_4240.txt
+ create mode 100644 outputs/workspace_output_1761202081_733.txt
+ create mode 100644 outputs/workspace_output_1761202090_137.txt
+ create mode 100644 outputs/workspace_output_1761202097_7749.txt
+ create mode 100644 outputs/workspace_output_1761202126_4670.txt
+ create mode 100644 outputs/workspace_output_1761202168_1829.txt
+ create mode 100644 outputs/workspace_output_1761202176_2399.txt
+ create mode 100644 outputs/workspace_output_1761202372_6420.txt
+ create mode 100644 outputs/workspace_output_1761202457_4244.txt
+ create mode 100644 outputs/workspace_output_1761202600_8174.txt
+ create mode 100644 outputs/workspace_output_1761202607_9376.txt
+ create mode 100644 outputs/workspace_output_1761202615_5562.txt
+ create mode 100644 outputs/workspace_output_1761202636_355.txt
+ create mode 100644 outputs/workspace_output_1761202657_2927.txt
+ create mode 100644 outputs/workspace_output_1761202678_9379.txt
+ create mode 100644 outputs/workspace_output_1761202698_2895.txt
+ create mode 100644 src/App.jsx.backup
+ create mode 100644 src/App_clean.jsx
+ create mode 100644 src/SyntaxHighlighter.css
+ create mode 100644 src/SyntaxHighlighter.jsx
