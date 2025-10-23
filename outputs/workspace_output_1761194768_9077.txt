@@ -1,0 +1,3 @@
+/usr/bin/bash: line 19: ai-code-agent-mobile.zip: command not found
+/usr/bin/bash: line 19: dist/index.html: Permission denied
+https://github.com/patriotnewsactivism/AI-Code-Agent/issues/1

@@ -1,0 +1,89 @@
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   dist/index.js
+	deleted:    src/App.js
+	modified:   src/main.jsx
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.created
+	AI-Code-Agent/
+	FIXES.md
+	ai-code-agent-deploy.zip
+	ai-code-agent-dist.tar.gz
+	ai-code-agent-fixed.zip
+	ai-code-agent-mobile-fixed.zip
+	ai-code-agent-mobile.zip
+	ai-code-agent-working.zip
+	deploy-fixed.sh
+	download-mobile.html
+	outputs/workspace_output_1761173212_3420.txt
+	outputs/workspace_output_1761173214_7936.txt
+	outputs/workspace_output_1761173220_2921.txt
+	outputs/workspace_output_1761173223_232.txt
+	outputs/workspace_output_1761173226_2790.txt
+	outputs/workspace_output_1761173229_7087.txt
+	outputs/workspace_output_1761193662_9027.txt
+	outputs/workspace_output_1761193754_2746.txt
+	outputs/workspace_output_1761193842_388.txt
+	outputs/workspace_output_1761193847_1531.txt
+	outputs/workspace_output_1761193979_5931.txt
+	outputs/workspace_output_1761193984_3431.txt
+	outputs/workspace_output_1761193988_1149.txt
+	outputs/workspace_output_1761194005_3230.txt
+	outputs/workspace_output_1761194020_3706.txt
+	outputs/workspace_output_1761194294_9091.txt
+	outputs/workspace_output_1761194300_8690.txt
+	outputs/workspace_output_1761194313_5923.txt
+	outputs/workspace_output_1761194387_6176.txt
+	outputs/workspace_output_1761194392_6591.txt
+	outputs/workspace_output_1761194768_9077.txt
+	outputs/workspace_output_1761194783_4303.txt
+	outputs/workspace_output_1761194793_512.txt
+	outputs/workspace_output_1761195015_9400.txt
+	outputs/workspace_output_1761195095_2606.txt
+	outputs/workspace_output_1761195527_8055.txt
+	outputs/workspace_output_1761195628_1922.txt
+	outputs/workspace_output_1761195860_537.txt
+	outputs/workspace_output_1761196945_8157.txt
+	outputs/workspace_output_1761196949_5444.txt
+	outputs/workspace_output_1761196974_6480.txt
+	outputs/workspace_output_1761196978_7166.txt
+	outputs/workspace_output_1761196995_757.txt
+	outputs/workspace_output_1761197018_7448.txt
+	outputs/workspace_output_1761197021_2558.txt
+	outputs/workspace_output_1761197027_5774.txt
+	outputs/workspace_output_1761197041_4445.txt
+	outputs/workspace_output_1761197046_565.txt
+	outputs/workspace_output_1761197050_3369.txt
+	outputs/workspace_output_1761197061_9742.txt
+	outputs/workspace_output_1761197067_3358.txt
+	outputs/workspace_output_1761197072_8396.txt
+	outputs/workspace_output_1761197076_6863.txt
+	outputs/workspace_output_1761197100_5911.txt
+	outputs/workspace_output_1761197109_5262.txt
+	outputs/workspace_output_1761197125_4542.txt
+	outputs/workspace_output_1761197130_6859.txt
+	outputs/workspace_output_1761197134_3639.txt
+	outputs/workspace_output_1761197153_4336.txt
+	outputs/workspace_output_1761197157_5926.txt
+	outputs/workspace_output_1761198463_5821.txt
+	outputs/workspace_output_1761198472_9125.txt
+	outputs/workspace_output_1761198475_4659.txt
+	outputs/workspace_output_1761198478_9964.txt
+	outputs/workspace_output_1761198481_3941.txt
+	outputs/workspace_output_1761198483_2726.txt
+	outputs/workspace_output_1761198487_6478.txt
+	outputs/workspace_output_1761198490_3126.txt
+	outputs/workspace_output_1761198493_3005.txt
+	outputs/workspace_output_1761198495_1202.txt
+	outputs/workspace_output_1761198498_6394.txt
+	outputs/workspace_output_1761198501_9930.txt
+	outputs/workspace_output_1761198504_8887.txt
+	src/App.jsx
+	summarized_conversations/
+	test.html
+
+no changes added to commit (use "git add" and/or "git commit -a")

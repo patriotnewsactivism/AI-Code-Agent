@@ -1,0 +1,24 @@
+total 36196
+drwxr-xr-x  7 root root     4096 Oct 23 04:39 .
+drwxr-xr-x  9 root root     4096 Oct 23 05:26 ..
+-rw-r--r--  1 root root       29 Oct 23 04:38 .created
+drwxr-xr-x  8 root root     4096 Oct 23 05:47 .git
+-rw-r--r--  1 root root      112 Oct 23 04:38 .gitignore
+-rw-r--r--  1 root root     2768 Oct 23 04:38 DEPLOYMENT.md
+-rw-r--r--  1 root root     2881 Oct 23 04:38 FEATURES.md
+-rw-r--r--  1 root root     2641 Oct 23 04:38 README.md
+-rw-r--r--  1 root root     3629 Oct 23 04:38 SUMMARY.md
+-rw-r--r--  1 root root     3642 Oct 23 04:38 ai-code-agent-dist.tar.gz
+-rw-r--r--  1 root root     3747 Oct 23 04:39 ai-code-agent-mobile.zip
+-rw-r--r--  1 root root 36928147 Oct 23 04:38 ai-code-agent.tar.gz
+-rw-r--r--  1 root root      698 Oct 23 04:38 deploy.sh
+drwxr-xr-x  2 root root       52 Oct 23 04:38 dist
+-rw-r--r--  1 root root     3190 Oct 23 04:39 download-mobile.html
+-rw-r--r--  1 root root      468 Oct 23 04:38 index.html
+drwxr-xr-x 39 root root     4096 Oct 23 04:38 node_modules
+drwxr-xr-x  2 root root     4096 Oct 23 04:38 outputs
+-rw-r--r--  1 root root    54945 Oct 23 04:38 package-lock.json
+-rw-r--r--  1 root root      361 Oct 23 04:38 package.json
+drwxr-xr-x  2 root root       48 Oct 23 04:38 src
+-rw-r--r--  1 root root     1245 Oct 23 04:38 todo.md
+-rw-r--r--  1 root root      475 Oct 23 04:38 vite.config.js

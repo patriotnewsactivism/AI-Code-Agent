@@ -1,0 +1,34 @@
+/workspace
+total 36444
+drwxr-xr-x  9 root root     4096 Oct 23 05:26 .
+drwxr-xr-x  1 root root     4096 Oct 23 05:46 ..
+-rw-r--r--  1 root root       29 Oct 23 04:34 .created
+drwxr-xr-x  8 root root     4096 Oct 23 05:00 .git
+-rw-r--r--  1 root root      112 Oct 22 22:45 .gitignore
+drwxr-xr-x  7 root root     4096 Oct 23 04:39 AI-Code-Agent
+-rw-r--r--  1 root root     2768 Oct 22 22:46 DEPLOYMENT.md
+-rw-r--r--  1 root root     2881 Oct 22 22:43 FEATURES.md
+-rw-r--r--  1 root root     1847 Oct 23 05:26 FIXES.md
+-rw-r--r--  1 root root     2641 Oct 22 22:46 README.md
+-rw-r--r--  1 root root     3629 Oct 22 22:46 SUMMARY.md
+-rw-r--r--  1 root root     3747 Oct 23 04:32 ai-code-agent-deploy.zip
+-rw-r--r--  1 root root     3642 Oct 22 22:47 ai-code-agent-dist.tar.gz
+-rw-r--r--  1 root root    56068 Oct 23 05:25 ai-code-agent-fixed.zip
+-rw-r--r--  1 root root    56068 Oct 23 05:25 ai-code-agent-mobile-fixed.zip
+-rw-r--r--  1 root root    56068 Oct 23 05:25 ai-code-agent-mobile.zip
+-rw-r--r--  1 root root    56068 Oct 23 05:25 ai-code-agent-working.zip
+-rw-r--r--  1 root root 36928147 Oct 22 22:45 ai-code-agent.tar.gz
+-rwxr-xr-x  1 root root     1128 Oct 23 05:25 deploy-fixed.sh
+-rwxr-xr-x  1 root root      698 Oct 22 22:45 deploy.sh
+drwxr-xr-x  2 root root       52 Oct 23 05:25 dist
+-rw-r--r--  1 root root     3190 Oct 23 04:31 download-mobile.html
+-rw-r--r--  1 root root      468 Oct 23 04:29 index.html
+drwxr-xr-x 41 root root     4096 Oct 22 22:41 node_modules
+drwxr-xr-x  2 root root     8192 Oct 23 05:47 outputs
+-rw-r--r--  1 root root    54865 Oct 22 22:40 package-lock.json
+-rw-r--r--  1 root root      361 Oct 22 22:40 package.json
+drwxr-xr-x  2 root root       49 Oct 23 05:25 src
+drwxr-xr-x  2 root root       63 Oct 23 05:22 summarized_conversations
+-rw-r--r--  1 root root      889 Oct 23 05:23 test.html
+-rw-r--r--  1 root root     1245 Oct 22 22:41 todo.md
+-rw-r--r--  1 root root      475 Oct 22 22:41 vite.config.js

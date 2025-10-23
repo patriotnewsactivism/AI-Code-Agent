@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Code Agent - Test</title>
+    <script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>AI Code Agent - Test</h1>
+        <p>If you see this, the basic HTML is working.</p>
+        <button onclick="loadApp()">Load AI Code Agent</button>
+    </div>
+    
+    <script>
+        function loadApp() {
+            document.getElementById('app').innerHTML = '<div id="root"></div>';
+            const script = document.createElement('script');
+            script.type = 'module';
+            script.src = './dist/index.js';
+            document.body.appendChild(script);
+        }
+    </script>
+</body>
+</html>
